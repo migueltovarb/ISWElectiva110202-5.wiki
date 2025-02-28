@@ -56,10 +56,62 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 | **RNF-026** | El sistema debe permitir exportación de reportes en formatos PDF y Excel. |
   
 
+# 📌 Objetivos de Negocio 
+
+* Optimizar la gestión de citas médicas para reducir tiempos de espera y mejorar la experiencia del paciente. 
+
+* Facilitar la comunicación entre médicos y pacientes mediante recordatorios y notificaciones en tiempo real. 
+
+* Asegurar el acceso seguro a la información médica, cumpliendo con normativas de privacidad y seguridad de datos. 
+
+* Digitalizar y centralizar el historial clínico de los pacientes para un mejor seguimiento y continuidad del tratamiento. 
+
+* Reducir ausencias en las citas médicas a través de recordatorios automatizados y confirmaciones previas. 
+
+* Aumentar la disponibilidad de atención médica mediante una plataforma escalable y eficiente. 
+
+*  Mejorar la toma de decisiones mediante reportes y análisis de datos sobre el uso del sistema. 
+
+
+# 📌 Restricciones de Negocio 
+
+* Cumplimiento legal: La plataforma debe cumplir con normativas de protección de datos médicos, como la Ley de Protección de Datos Personales (LOPD) y/o HIPAA si aplica. 
+
+* Política de cancelaciones: No se pueden cancelar citas con menos de 24 horas de anticipación para evitar inconvenientes con los médicos. 
+
+* Manejo de disponibilidad: Los médicos pueden bloquear su agenda, pero deben hacerlo con una anticipación mínima de 48 horas. 
+
+* Acceso restringido: Solo los médicos y el personal autorizado pueden acceder al historial clínico de los pacientes. 
+
+* Auditoría obligatoria: Se debe mantener un registro de todas las modificaciones realizadas en las citas y expedientes médicos. 
+
+* Límites en la exportación de datos: Los pacientes solo pueden exportar su historial médico con previa autorización del médico tratante. 
 
 
 
+# 📌 Restricciones Tecnologicas
+
+* Soporte multiplataforma: La aplicación debe ser accesible desde navegadores web modernos y dispositivos móviles. 
+
+* Base de datos: Se usará postgresql por su flexibilidad para manejar historiales médicos y citas. 
+
+* Lenguajes de programación: El backend será desarrollado en Python con Django, y el frontend en React  
+
+* Integración con terceros: Se deben usar APIs estándar para correos (SMTP), mensajería (Twilio o Firebase)  
+
+* Tiempo de respuesta: Las operaciones críticas (agendar citas, consultar historial) deben ejecutarse en menos de 2 segundos. 
+
+* Seguridad y autenticación: Se debe implementar JWT (JSON Web Tokens) para la autenticación de usuarios. 
+
+* Respaldo de datos: Se deben realizar copias de seguridad automáticas cada 24 horas. 
+
+* Escalabilidad: La arquitectura debe permitir la integración con sistemas hospitalarios en el futuro. 
+
+* Límites de almacenamiento: Se debe restringir el tamaño máximo de archivos adjuntos en el historial médico a 5MB por archivo.
 
 
+# 📌 Restricciones Tecnologicas
+
+[User Story Mapping](https://miro.com/app/board/uXjVIYXWt0M=/?share_link_id=68635524069)
 
 
