@@ -110,7 +110,7 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 * Límites de almacenamiento: Se debe restringir el tamaño máximo de archivos adjuntos en el historial médico a 5MB por archivo.
 
 
-# 📌 Restricciones Tecnologicas
+# 📌 User Story Mapping
 
 [User Story Mapping](https://miro.com/app/board/uXjVIYXWt0M=/?share_link_id=68635524069)
 
