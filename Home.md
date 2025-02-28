@@ -35,9 +35,9 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 | **RNF-006** | Debe implementarse autenticación multifactor (MFA) para médicos y administradores. |
 | **RNF-007** | La API debe contar con protección contra ataques como inyección SQL, XSS y CSRF. |
 | **RNF-008** | Las consultas de citas médicas deben responder en menos de 2 segundos. |
-| **RNF-009** | El sistema debe soportar al menos 1000 usuarios concurrentes sin degradación del rendimiento. |
+| **RNF-009** | El sistema debe soportar al menos 100 usuarios concurrentes sin degradación del rendimiento. |
 | **RNF-010** | La infraestructura debe ser capaz de escalar automáticamente según la demanda. |
-| **RNF-011** | La plataforma debe poder manejar hasta 100,000 registros de pacientes sin afectar el rendimiento. |
+| **RNF-011** | La plataforma debe poder manejar hasta 100 registros de pacientes sin afectar el rendimiento. |
 | **RNF-012** | La interfaz debe permitir agendar o cancelar citas en menos de 3 clics. |
 | **RNF-013** | La plataforma debe ser accesible desde dispositivos móviles y escritorio. |
 | **RNF-014** | El sistema debe ofrecer soporte para múltiples idiomas (español e inglés). |
