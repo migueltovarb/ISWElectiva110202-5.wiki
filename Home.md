@@ -27,7 +27,7 @@
 | [HU024](https://github.com/migueltovarb/ISWElectiva110202-5/issues/33) | Prescripción de medicamentos|
 | [HU025](https://github.com/migueltovarb/ISWElectiva110202-5/issues/34) | Generación de receta médica digital|
 | [HU026](https://github.com/migueltovarb/ISWElectiva110202-5/issues/3) | Historial clínico del paciente |
-| [HU0027](https://github.com/migueltovarb/ISWElectiva110202-5/issues/8) | Historial de citas y consultas del paciente|
+| [HU027](https://github.com/migueltovarb/ISWElectiva110202-5/issues/8) | Historial de citas y consultas del paciente|
 | [HU028](https://github.com/migueltovarb/ISWElectiva110202-5/issues/10) | Notificación de consulta finalizada |
 | [HU029](https://github.com/migueltovarb/ISWElectiva110202-5/issues/13) | Adjuntar documentos médicos|
 | [HU030](https://github.com/migueltovarb/ISWElectiva110202-5/issues/17) | Revisión de análisis de laboratorio|
