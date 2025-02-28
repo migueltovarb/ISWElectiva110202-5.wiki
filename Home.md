@@ -176,6 +176,133 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 |-------------------------------------------|--------------------------------------------------------|
 | Los datos se almacenan y transmiten cifrados. | Implementación de AES-256 para datos en reposo y TLS 1.2+ en tránsito |
 
+| ID  | LATENCIA | VERSION |
+|-----|----------|---------|
+| 3 |          | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario autenticado paciente o médico | Intento de acceso a historial clínico | Módulo de control de acceso |Plataforma en operación normal | 
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Solo los médicos pueden visualizar los historiales | Implementación de roles y permisos con RBAC. |
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 4|          | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario autenticado | Acceso o modificación de datos médicos | Sistema de auditoría |Plataforma en producción | 
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Se almacena un log con fecha, usuario y acción realizada | Logs accesibles por administradores y retenidos por al menos 1 año |
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 5|          | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario o atacante | 5 intentos fallidos de inicio de sesión | Sistema de autenticación |Plataforma en producción | 
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Cuenta bloqueada temporalmente | Bloqueo de 10 minutos o hasta restablecimiento manual|
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 6 |          | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Médico o administrador| Intento de inicio de sesión| Sistema de autenticación |Plataforma en producción | 
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Solicitud de código adicional (SMS, app de autenticación) | Acceso concedido solo tras validación de MFA|
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 7 |          | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Atacante externo| Intento de explotación de vulnerabilidades| API del sistema |Plataforma en producción | 
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Solicitud de código adicional (SMS, app de autenticación) | implementación de validación de entradas, ORM seguro y token CSRF|
+
+ESCALABILIDAD.
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 8 |          | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario autenticado| Consulta de citas médicas | Base de datos y backend |Plataforma en producción | 
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Respuesta rápida sin demoras perceptibles. | Tiempo de respuesta menor a 2 segundos en el 95% de los casos|
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 9 |          | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Aumento de carga| Incremento en la demanda de usuarios | Infraestructura en la nube |Plataforma en producción | 
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Escalado automático de recursos | Disponibilidad de instancias adicionales en menos de 30 segundos|
+
+RENDIMIENTO
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 10 |          | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Múltiples usuarios simultáneos| Acceso concurrente al sistema | Servidor y base de datos |Plataforma bajo carga máxima esperada | 
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Funcionamiento estable sin degradación. | CPU menor al 70%, sin errores de tiempo de espera|
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 11 |          | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+|Sistema en producción| Búsqueda y gestión de grandes volúmenes de datos |Plataforma con registros en crecimiento| 
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Consultas eficientes sin degradación | Tiempo de consulta menor a 2 segundo|
+
+Usabilidad 
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 12 |          | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario | Intento de agendar o cancelar cita |Interfaz de usuario| Plataforma en producción |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Flujo de usuario optimizado | Cita gestionada en máximo 3 interacciones |
+
+
 
 
 
