@@ -139,3 +139,8 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 [User Story Mapping](https://miro.com/app/board/uXjVIYXWt0M=/?share_link_id=68635524069)
 
 
+# 📌 Escenarios de Calidad
+
+# 📌 Arbol de Utilidades
+
+[Arbol de utilidades](https://acortar.link/RcPBhc)
