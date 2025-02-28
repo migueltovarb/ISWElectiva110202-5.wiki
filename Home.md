@@ -54,23 +54,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # 📌 Requisitos No Funcionales  
 
 A continuación, se presentan los requisitos no funcionales organizados en una tabla para facilitar su lectura y gestión.  
@@ -164,7 +147,39 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 [User Story Mapping](https://miro.com/app/board/uXjVIYXWt0M=/?share_link_id=68635524069)
 
 
-# 📌 Escenarios de Calidad
+# 📌 Escenarios de Calida
+
+# SEGURIDAD
+
+| ID  | LATENCIA | VERSION |
+|-----|----------|---------|
+| 1   |          | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario no autenticado | Intento de acceso a la plataforma | Módulo de autenticación | Plataforma en operación normal |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Se solicita ingreso de correo y contraseña | Acceso solo si las credenciales son correctas |
+
+
+| ID  | LATENCIA | VERSION |
+|-----|----------|---------|
+| 2  |          | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario autenticado o atacante externo | Acceso o transmisión de datos sensibles | Base de datos y canal de comunicación | Plataforma en operación | 
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Los datos se almacenan y transmiten cifrados. | Implementación de AES-256 para datos en reposo y TLS 1.2+ en tránsito |
+
+
+
+
+
 
 # 📌 Arbol de Utilidades
 
