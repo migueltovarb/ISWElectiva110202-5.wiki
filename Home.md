@@ -73,19 +73,16 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 | **RNF-011** | La plataforma debe poder manejar hasta 100 registros de pacientes sin afectar el rendimiento. |
 | **RNF-012** | La interfaz debe permitir agendar o cancelar citas en menos de 3 clics. |
 | **RNF-013** | La plataforma debe ser accesible desde dispositivos móviles y escritorio. |
-| **RNF-014** | El sistema debe ofrecer soporte para múltiples idiomas (español e inglés). |
-| **RNF-015** | Se debe implementar un modo oscuro para mejorar la experiencia del usuario. |
-| **RNF-016** | La navegación debe ser intuitiva, siguiendo principios de usabilidad como la norma ISO 9241. |
-| **RNF-017** | El sistema debe estar disponible el 99.9% del tiempo (SLA). |
-| **RNF-018** | En caso de fallo, el sistema debe recuperarse en menos de 5 minutos. |
-| **RNF-019** | Se deben realizar copias de seguridad automáticas cada 24 horas. |
-| **RNF-020** | En caso de pérdida de datos, el sistema debe poder restaurarse en menos de 30 minutos. |
-| **RNF-021** | El sistema debe permitir actualizaciones sin afectar el servicio. |
-| **RNF-022** | Las actualizaciones deben probarse en un entorno de staging antes de su lanzamiento. |
-| **RNF-023** | Se debe garantizar compatibilidad con versiones anteriores hasta 2 años después de su lanzamiento. |
-| **RNF-024** | El sistema debe ser compatible con los navegadores Chrome, Firefox, Safari y Edge (últimas versiones). |
-| **RNF-025** | La plataforma debe integrarse con servicios de correo electrónico para notificaciones. |
-| **RNF-026** | El sistema debe permitir exportación de reportes en formatos PDF y Excel. |
+| **RNF-014** | La navegación debe ser intuitiva, siguiendo principios de usabilidad como la norma ISO 9241. |
+| **RNF-015** | El sistema debe estar disponible el 99.9% del tiempo (SLA). |
+| **RNF-016** | En caso de fallo, el sistema debe recuperarse en menos de 5 minutos. |
+| **RNF-017** | Se deben realizar copias de seguridad automáticas cada 24 horas. |
+| **RNF-018** | En caso de pérdida de datos, el sistema debe poder restaurarse en menos de 30 minutos. |
+| **RNF-019** | El sistema debe permitir actualizaciones sin afectar el servicio. |
+| **RNF-020** | Se debe garantizar compatibilidad con versiones anteriores hasta 2 años después de su lanzamiento. |
+| **RNF-021** | El sistema debe ser compatible con los navegadores Chrome, Firefox, Safari y Edge (últimas versiones). |
+| **RNF-022** | La plataforma debe integrarse con servicios de correo electrónico para notificaciones. |
+| **RNF-023** | El sistema debe permitir exportación de reportes en formatos PDF y Excel. |
   
 
 # 📌 Objetivos de Negocio 
@@ -107,7 +104,7 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 
 # 📌 Restricciones de Negocio 
 
-* Cumplimiento legal: La plataforma debe cumplir con normativas de protección de datos médicos, como la Ley de Protección de Datos Personales (LOPD) y/o HIPAA si aplica. 
+* Cumplimiento legal: La plataforma debe cumplir con normativas de protección de datos médicos, como la Ley de Protección de Datos Personales 
 
 * Política de cancelaciones: No se pueden cancelar citas con menos de 24 horas de anticipación para evitar inconvenientes con los médicos. 
 
@@ -301,10 +298,6 @@ Usabilidad
 | RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
 |-------------------------------------------|--------------------------------------------------------|
 | Flujo de usuario optimizado | Cita gestionada en máximo 3 interacciones |
-
-
-
-
 
 
 
