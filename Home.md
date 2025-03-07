@@ -232,7 +232,7 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 |-------------------------------------------|--------------------------------------------------------|
 | Solicitud de código adicional (SMS, app de autenticación) | implementación de validación de entradas, ORM seguro y token CSRF|
 
-ESCALABILIDAD.
+ # ESCALABILIDAD.
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
@@ -258,7 +258,7 @@ ESCALABILIDAD.
 |-------------------------------------------|--------------------------------------------------------|
 | Escalado automático de recursos | Disponibilidad de instancias adicionales en menos de 30 segundos|
 
-RENDIMIENTO
+# RENDIMIENTO
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
@@ -284,7 +284,7 @@ RENDIMIENTO
 |-------------------------------------------|--------------------------------------------------------|
 | Consultas eficientes sin degradación | Tiempo de consulta menor a 2 segundo|
 
-Usabilidad 
+# Usabilidad 
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
