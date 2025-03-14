@@ -303,3 +303,20 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 # 📌 Arbol de Utilidades
 
 [Arbol de utilidades](https://acortar.link/RcPBhc)
+
+# 📌 Vistas 4+1 
+# Vista de Contexto 
+
+![ZLDBZXCn4Dtx5ANUC5cCk04Q9X4VYQ0XBGvGSbSYIuuhShaH274W5gmuGYv6gZFkfgSqa-pQVi_zdbyztqd1NFfzTEuLh6WRKl3X-3T1Hu2-S2Q1Gmx9XmD64ZViGVE0Fb0gr00Ar4K5ryVVNV0yO6lIpugyxVOd0IaPEyu3Fjkn7YB82QGzJYPS9bymxI91qvv1DVk](https://github.com/user-attachments/assets/fc59a7bb-d83d-4c37-b167-0bdfe3118e4a)
+
+# Vista de Despliegue 
+
+![PP3DIWCn483lynJ3dlHGl7kGjbHHaB9jLZn83sDt2EjFKYP9KSHtTnhPPT0Saipao-JBp5CcoUNz3I34dh5vI8LaY0rImf9Oy0jGnzEQZkofZuAF_Bo3xv6_aHWoXxuPmItJFkFYS32GOpaEfxjBshzQUFL2mKTSj7UxtyH4wYjujlP3-3WtXPQK67MpeXpJLAMDANj](https://github.com/user-attachments/assets/5ff354a0-c07f-4302-9fd3-80e86ab4f294)
+
+# Vista de Información
+
+![hLCnRjn03Ept5SGr1XBOI5fL1kwAf70G9F43U5pUcS2AD9PKcY0FIkqdtCTo2mc6b8MxL5eDYPdXSFVU0sjCOqatSE2Jg91SNXGoGq47rf2CcHt857nomAXodC8yKK5t-8eahC7mAm6ybpp0u-FdGpkhZSVA0toFAdfk25cjR6iakF39T8ETc9xm2vACZVXQEc1mAsI](https://github.com/user-attachments/assets/98dcba8a-2655-4adf-89b8-34cb136f3b21)
+
+# Vista de Desarrollo
+
+![PPF1Rjim38RlVWh2btM7OlSTXZPnEdHOkon1TnqucKtLEM8WoKQnOO-qqnwXBpRHikgmEOaXF_waIUOYHFInttVL0SrFt17KLvvT9DV2sORGnBSr_Au03EyFxCX5g9V5f01trpMWF1hPaX-iiHpWSfs9z7ulojMVQYwtICPOhNb4j-FJSZVSKiTXL9bi3Nop8MAEP_E](https://github.com/user-attachments/assets/77c2102c-7c2a-45f0-84a5-3d6c7f68929e)
