@@ -305,6 +305,7 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 [Arbol de utilidades](https://acortar.link/RcPBhc)
 
 # 📌 Vistas 4+1 
+
 # Vista de Contexto 
 
 ![ZLDBZXCn4Dtx5ANUC5cCk04Q9X4VYQ0XBGvGSbSYIuuhShaH274W5gmuGYv6gZFkfgSqa-pQVi_zdbyztqd1NFfzTEuLh6WRKl3X-3T1Hu2-S2Q1Gmx9XmD64ZViGVE0Fb0gr00Ar4K5ryVVNV0yO6lIpugyxVOd0IaPEyu3Fjkn7YB82QGzJYPS9bymxI91qvv1DVk](https://github.com/user-attachments/assets/fc59a7bb-d83d-4c37-b167-0bdfe3118e4a)
@@ -320,3 +321,7 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 # Vista de Desarrollo
 
 ![PPF1Rjim38RlVWh2btM7OlSTXZPnEdHOkon1TnqucKtLEM8WoKQnOO-qqnwXBpRHikgmEOaXF_waIUOYHFInttVL0SrFt17KLvvT9DV2sORGnBSr_Au03EyFxCX5g9V5f01trpMWF1hPaX-iiHpWSfs9z7ulojMVQYwtICPOhNb4j-FJSZVSKiTXL9bi3Nop8MAEP_E](https://github.com/user-attachments/assets/77c2102c-7c2a-45f0-84a5-3d6c7f68929e)
+
+# Vista Funcional
+
+![RPD1RYen38RtSmfhzkZTu8aduD4D4gBg0QoCDOeQ4XHd9Agg1-gQ8t2nCcvS7DGT-Vu_nlwTMNB1NAPZwD2LbA7Ve_CK2_M037fGSNVz7BnBiE4JEO_1Sq4nxcZcQlit77syQHc7b4KNqdKdTAyu4lHRukAlbmW3mSeNv1xUEu29oI7JhS98SS0icXIem7fM61q5Qr9](https://github.com/user-attachments/assets/c74304fa-48fa-4d77-93a5-7b10d5f2b6b9)
