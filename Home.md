@@ -57,8 +57,7 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 |RNF-016:| En caso de pérdida de datos, el sistema debe poder restaurarse en menos de 30 minutos.|
 |RNF-017:| El sistema debe permitir actualizaciones sin afectar el servicio.|
 |RNF-018: |Se debe garantizar compatibilidad con versiones anteriores hasta 2 años después de su lanzamiento.|
-|RNF-019: |La plataforma debe integrarse con servicios de correo electrónico para notificaciones.|
-|RNF-020:| El sistema debe permitir exportación de reportes en formatos PDF y Excel.|
+
 
 # 📌 Objetivos de Negocio 
 
