@@ -9,7 +9,6 @@
 | [HU006](https://github.com/migueltovarb/ISWElectiva110202-5/issues/7) | Gestión del perfil del médico |
 | [HU007](https://github.com/migueltovarb/ISWElectiva110202-5/issues/9) | Cambio de contraseña |
 | [HU008](https://github.com/migueltovarb/ISWElectiva110202-5/issues/35) | Eliminación de cuenta |
-| [HU009](https://github.com/migueltovarb/ISWElectiva110202-5/issues/11) | Administración de roles y permisos |
 | [HU010](https://github.com/migueltovarb/ISWElectiva110202-5/issues/12) | Verificación de identidad |
 | [HU011](https://github.com/migueltovarb/ISWElectiva110202-5/issues/14) | Solicitar cita médica |
 | [HU012](https://github.com/migueltovarb/ISWElectiva110202-5/issues/15) | Selección de especialidad |
@@ -25,30 +24,13 @@
 | [HU022](https://github.com/migueltovarb/ISWElectiva110202-5/issues/30) | Ingreso de síntomas del paciente|
 | [HU023](https://github.com/migueltovarb/ISWElectiva110202-5/issues/31) | Diagnóstico del paciente|
 | [HU024](https://github.com/migueltovarb/ISWElectiva110202-5/issues/33) | Prescripción de medicamentos|
-| [HU025](https://github.com/migueltovarb/ISWElectiva110202-5/issues/34) | Generación de receta médica digital|
 | [HU026](https://github.com/migueltovarb/ISWElectiva110202-5/issues/3) | Historial clínico del paciente |
 | [HU027](https://github.com/migueltovarb/ISWElectiva110202-5/issues/8) | Historial de citas y consultas del paciente|
-| [HU028](https://github.com/migueltovarb/ISWElectiva110202-5/issues/10) | Notificación de consulta finalizada |
-| [HU029](https://github.com/migueltovarb/ISWElectiva110202-5/issues/13) | Adjuntar documentos médicos|
-| [HU030](https://github.com/migueltovarb/ISWElectiva110202-5/issues/17) | Revisión de análisis de laboratorio|
-| [HU031](https://github.com/migueltovarb/ISWElectiva110202-5/issues/19) | Recordatorio de cita por correo |
-| [HU032](https://github.com/migueltovarb/ISWElectiva110202-5/issues/21) | Recordatorio de cita por SMS |
 | [HU033](https://github.com/migueltovarb/ISWElectiva110202-5/issues/23) | Confirmación de asistencia|
 | [HU034](https://github.com/migueltovarb/ISWElectiva110202-5/issues/27) | Notificación de cancelación de cita |
-| [HU035](https://github.com/migueltovarb/ISWElectiva110202-5/issues/32) | Notificación de nuevos médicos disponibles |
-| [HU036](https://github.com/migueltovarb/ISWElectiva110202-5/issues/36) | Notificación de cambio de horario de mi médico |
-| [HU037](https://github.com/migueltovarb/ISWElectiva110202-5/issues/37) | Notificación de cita pendiente de confirmación |
-| [HU038](https://github.com/migueltovarb/ISWElectiva110202-5/issues/38) | Notificación de receta médica disponible |
-| [HU039](https://github.com/migueltovarb/ISWElectiva110202-5/issues/39) | Notificación de consulta finalizada |
 | [HU040](https://github.com/migueltovarb/ISWElectiva110202-5/issues/40) | Reporte de citas médicas|
 | [HU041](https://github.com/migueltovarb/ISWElectiva110202-5/issues/41) | Gestión de usuarios|
-| [HU042](https://github.com/migueltovarb/ISWElectiva110202-5/issues/42) | Bloqueo de cuentas inactivas|
-| [HU043](https://github.com/migueltovarb/ISWElectiva110202-5/issues/43) | Reporte de especialidades más solicitadas|
-| [HU044](https://github.com/migueltovarb/ISWElectiva110202-5/issues/44) | Monitoreo de disponibilidad médica|
-| [HU045](https://github.com/migueltovarb/ISWElectiva110202-5/issues/45) | Exportación de reportes |
-| [HU046](https://github.com/migueltovarb/ISWElectiva110202-5/issues/46) | Configuración de tiempos de espera|
 | [HU047](https://github.com/migueltovarb/ISWElectiva110202-5/issues/47) | Gestión de horarios médicos|
-| [HU048](https://github.com/migueltovarb/ISWElectiva110202-5/issues/48) | Auditoría del sistema|
 | [HU049](https://github.com/migueltovarb/ISWElectiva110202-5/issues/33) | Prescripción de medicamentos|
 | [HU050](https://github.com/migueltovarb/ISWElectiva110202-5/issues/34) | Generación de receta médica digital|
 
