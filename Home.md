@@ -189,7 +189,7 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
-| Médico o administrador| Intento de inicio de sesión| Sistema de autenticación |Plataforma en producción | 
+| Médico | Intento de inicio de sesión| Sistema de autenticación |Plataforma en producción | 
 
 | RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
 |-------------------------------------------|--------------------------------------------------------|
@@ -253,7 +253,7 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
-|Sistema en producción| Búsqueda y gestión de grandes volúmenes de datos |Plataforma con registros en crecimiento| 
+|Sistema en producción   | Búsqueda y gestión de grandes volúmenes de datos |Plataforma con registros en crecimiento         | 
 
 | RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
 |-------------------------------------------|--------------------------------------------------------|
