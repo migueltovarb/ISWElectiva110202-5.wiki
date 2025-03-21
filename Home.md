@@ -100,15 +100,15 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 
 * Lenguajes de programación: El backend será desarrollado en Python con Django, y el frontend en React  
 
-* Integración con terceros: Se deben usar APIs estándar para correos (SMTP), mensajería (Twilio o Firebase)  
+* El sistema debe soportar al menos 100 usuarios concurrentes sin degradación del rendimiento.
 
 * Tiempo de respuesta: Las operaciones críticas (agendar citas, consultar historial) deben ejecutarse en menos de 2 segundos. 
-
-* Seguridad y autenticación: Se debe implementar JWT (JSON Web Tokens) para la autenticación de usuarios. 
 
 * Respaldo de datos: Se deben realizar copias de seguridad automáticas cada 24 horas. 
 
 * Escalabilidad: La arquitectura debe permitir la integración con sistemas hospitalarios en el futuro. 
+
+*La plataforma debe ser accesible desde dispositivos móviles y escritorio, utilizando React como framework frontend.
 
 * Límites de almacenamiento: Se debe restringir el tamaño máximo de archivos adjuntos en el historial médico a 5MB por archivo.
 
