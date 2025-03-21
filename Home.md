@@ -9,7 +9,7 @@
 | [HU006](https://github.com/migueltovarb/ISWElectiva110202-5/issues/7) | Gestión del perfil del médico |
 | [HU007](https://github.com/migueltovarb/ISWElectiva110202-5/issues/9) | Cambio de contraseña |
 | [HU008](https://github.com/migueltovarb/ISWElectiva110202-5/issues/35) | Eliminación de cuenta |
-| [HU09](https://github.com/migueltovarb/ISWElectiva110202-5/issues/12) | Verificación de identidad |
+| [HU009](https://github.com/migueltovarb/ISWElectiva110202-5/issues/12) | Verificación de identidad |
 | [HU010](https://github.com/migueltovarb/ISWElectiva110202-5/issues/14) | Solicitar cita médica |
 | [HU011](https://github.com/migueltovarb/ISWElectiva110202-5/issues/15) | Selección de especialidad |
 | [HU012](https://github.com/migueltovarb/ISWElectiva110202-5/issues/16) | Selección de fecha y hora |
