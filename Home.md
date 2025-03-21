@@ -29,8 +29,6 @@
 | [HU033](https://github.com/migueltovarb/ISWElectiva110202-5/issues/23) | Confirmación de asistencia|
 | [HU034](https://github.com/migueltovarb/ISWElectiva110202-5/issues/27) | Notificación de cancelación de cita |
 | [HU040](https://github.com/migueltovarb/ISWElectiva110202-5/issues/40) | Reporte de citas médicas|
-| [HU041](https://github.com/migueltovarb/ISWElectiva110202-5/issues/41) | Gestión de usuarios|
-| [HU047](https://github.com/migueltovarb/ISWElectiva110202-5/issues/47) | Gestión de horarios médicos|
 | [HU049](https://github.com/migueltovarb/ISWElectiva110202-5/issues/33) | Prescripción de medicamentos|
 | [HU050](https://github.com/migueltovarb/ISWElectiva110202-5/issues/34) | Generación de receta médica digital|
 
