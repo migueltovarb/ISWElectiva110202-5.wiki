@@ -108,7 +108,7 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 
 * Escalabilidad: La arquitectura debe permitir la integración con sistemas hospitalarios en el futuro. 
 
-*La plataforma debe ser accesible desde dispositivos móviles y escritorio, utilizando React como framework frontend.
+* La plataforma debe ser accesible desde dispositivos móviles y escritorio, utilizando React como framework frontend.
 
 * Límites de almacenamiento: Se debe restringir el tamaño máximo de archivos adjuntos en el historial médico a 5MB por archivo.
 
