@@ -287,7 +287,8 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 
 # Vista de Despliegue 
 
-![PP3DIWCn483lynJ3dlHGl7kGjbHHaB9jLZn83sDt2EjFKYP9KSHtTnhPPT0Saipao-JBp5CcoUNz3I34dh5vI8LaY0rImf9Oy0jGnzEQZkofZuAF_Bo3xv6_aHWoXxuPmItJFkFYS32GOpaEfxjBshzQUFL2mKTSj7UxtyH4wYjujlP3-3WtXPQK67MpeXpJLAMDANj](https://github.com/user-attachments/assets/5ff354a0-c07f-4302-9fd3-80e86ab4f294)
+![Captura de pantalla 2025-03-20 221112](https://github.com/user-attachments/assets/a21bc6d7-e66d-427a-8362-c85bbf332ff9)
+
 
 # Vista de Información
 
