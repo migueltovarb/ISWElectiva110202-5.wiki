@@ -282,22 +282,22 @@ A continuación, se presentan los requisitos no funcionales organizados en una t
 # 📌 Vistas 4+1 
 
 # Vista de Contexto 
+![Captura de pantalla 2025-03-20 221112](https://github.com/user-attachments/assets/944113b0-9309-4faa-9096-30057ff3c939)
 
-![ZLDBZXCn4Dtx5ANUC5cCk04Q9X4VYQ0XBGvGSbSYIuuhShaH274W5gmuGYv6gZFkfgSqa-pQVi_zdbyztqd1NFfzTEuLh6WRKl3X-3T1Hu2-S2Q1Gmx9XmD64ZViGVE0Fb0gr00Ar4K5ryVVNV0yO6lIpugyxVOd0IaPEyu3Fjkn7YB82QGzJYPS9bymxI91qvv1DVk](https://github.com/user-attachments/assets/fc59a7bb-d83d-4c37-b167-0bdfe3118e4a)
 
 # Vista de Despliegue 
-
-![Captura de pantalla 2025-03-20 221112](https://github.com/user-attachments/assets/a21bc6d7-e66d-427a-8362-c85bbf332ff9)
+![Captura de pantalla 2025-03-20 221558](https://github.com/user-attachments/assets/710f089b-eb5f-47e7-b5e5-ecb0afaafa5c)
 
 
 # Vista de Información
+![Captura de pantalla 2025-03-20 221642](https://github.com/user-attachments/assets/09425b30-31d9-4b85-a9b6-504752964288)
 
-![hLCnRjn03Ept5SGr1XBOI5fL1kwAf70G9F43U5pUcS2AD9PKcY0FIkqdtCTo2mc6b8MxL5eDYPdXSFVU0sjCOqatSE2Jg91SNXGoGq47rf2CcHt857nomAXodC8yKK5t-8eahC7mAm6ybpp0u-FdGpkhZSVA0toFAdfk25cjR6iakF39T8ETc9xm2vACZVXQEc1mAsI](https://github.com/user-attachments/assets/98dcba8a-2655-4adf-89b8-34cb136f3b21)
 
 # Vista de Desarrollo
 
-![PPF1Rjim38RlVWh2btM7OlSTXZPnEdHOkon1TnqucKtLEM8WoKQnOO-qqnwXBpRHikgmEOaXF_waIUOYHFInttVL0SrFt17KLvvT9DV2sORGnBSr_Au03EyFxCX5g9V5f01trpMWF1hPaX-iiHpWSfs9z7ulojMVQYwtICPOhNb4j-FJSZVSKiTXL9bi3Nop8MAEP_E](https://github.com/user-attachments/assets/77c2102c-7c2a-45f0-84a5-3d6c7f68929e)
+![Captura de pantalla 2025-03-20 221736](https://github.com/user-attachments/assets/598d845f-2dfd-4b76-8e3c-276bf1f0d4eb)
 
 # Vista Funcional
 
-![RPD1RYen38RtSmfhzkZTu8aduD4D4gBg0QoCDOeQ4XHd9Agg1-gQ8t2nCcvS7DGT-Vu_nlwTMNB1NAPZwD2LbA7Ve_CK2_M037fGSNVz7BnBiE4JEO_1Sq4nxcZcQlit77syQHc7b4KNqdKdTAyu4lHRukAlbmW3mSeNv1xUEu29oI7JhS98SS0icXIem7fM61q5Qr9](https://github.com/user-attachments/assets/c74304fa-48fa-4d77-93a5-7b10d5f2b6b9)
+![Captura de pantalla 2025-03-20 221841](https://github.com/user-attachments/assets/87e825ba-08e9-4e46-8950-243d0208685a)
+
