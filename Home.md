@@ -28,7 +28,6 @@
 | [HU027](https://github.com/migueltovarb/ISWElectiva110202-5/issues/8) | Historial de citas y consultas del paciente|
 | [HU033](https://github.com/migueltovarb/ISWElectiva110202-5/issues/23) | Confirmación de asistencia|
 | [HU034](https://github.com/migueltovarb/ISWElectiva110202-5/issues/27) | Notificación de cancelación de cita |
-| [HU040](https://github.com/migueltovarb/ISWElectiva110202-5/issues/40) | Reporte de citas médicas|
 | [HU049](https://github.com/migueltovarb/ISWElectiva110202-5/issues/33) | Prescripción de medicamentos|
 | [HU050](https://github.com/migueltovarb/ISWElectiva110202-5/issues/34) | Generación de receta médica digital|
 
