@@ -1,303 +1,117 @@
-# 📌 Historias de Usuario
-| ID | Descripción |
-|-------|-------------|
-| [HU001](https://github.com/migueltovarb/ISWElectiva110202-5/issues/1) | Registro de pacientes |
-| [HU002](https://github.com/migueltovarb/ISWElectiva110202-5/issues/2) | Registro de Médicos |
-| [HU003](https://github.com/migueltovarb/ISWElectiva110202-5/issues/4) | Inicio de sesión |
-| [HU004](https://github.com/migueltovarb/ISWElectiva110202-5/issues/5) | Recuperación de contraseña|
-| [HU005](https://github.com/migueltovarb/ISWElectiva110202-5/issues/6) | Gestión del perfil del paciente|
-| [HU006](https://github.com/migueltovarb/ISWElectiva110202-5/issues/7) | Gestión del perfil del médico |
-| [HU007](https://github.com/migueltovarb/ISWElectiva110202-5/issues/9) | Cambio de contraseña |
-| [HU008](https://github.com/migueltovarb/ISWElectiva110202-5/issues/35) | Eliminación de cuenta |
-| [HU009](https://github.com/migueltovarb/ISWElectiva110202-5/issues/12) | Verificación de identidad |
-| [HU010](https://github.com/migueltovarb/ISWElectiva110202-5/issues/14) | Solicitar cita médica |
-| [HU011](https://github.com/migueltovarb/ISWElectiva110202-5/issues/15) | Selección de especialidad |
-| [HU012](https://github.com/migueltovarb/ISWElectiva110202-5/issues/16) | Selección de fecha y hora |
-| [HU013](https://github.com/migueltovarb/ISWElectiva110202-5/issues/18) | Confirmación de cita |
-| [HU014](https://github.com/migueltovarb/ISWElectiva110202-5/issues/20) | Cancelación de cita|
-| [HU015](https://github.com/migueltovarb/ISWElectiva110202-5/issues/22) | Reagendar cita|
-| [HU016](https://github.com/migueltovarb/ISWElectiva110202-5/issues/24) | Ver mis citas agendadas|
-| [HU017](https://github.com/migueltovarb/ISWElectiva110202-5/issues/25) | Notificación de cita al médico |
-| [HU018](https://github.com/migueltovarb/ISWElectiva110202-5/issues/26) | Recordatorio de cita|
-| [HU019](https://github.com/migueltovarb/ISWElectiva110202-5/issues/28) | Bloqueo de agenda del médico|
-| [HU020](https://github.com/migueltovarb/ISWElectiva110202-5/issues/29) | Registro de consulta médica|
-| [HU021](https://github.com/migueltovarb/ISWElectiva110202-5/issues/30) | Ingreso de síntomas del paciente|
-| [HU022](https://github.com/migueltovarb/ISWElectiva110202-5/issues/31) | Diagnóstico del paciente|
-| [HU023](https://github.com/migueltovarb/ISWElectiva110202-5/issues/33) | Prescripción de medicamentos|
-| [HU024](https://github.com/migueltovarb/ISWElectiva110202-5/issues/3) | Historial clínico del paciente |
-| [HU025](https://github.com/migueltovarb/ISWElectiva110202-5/issues/8) | Historial de citas y consultas del paciente|
-| [HU026](https://github.com/migueltovarb/ISWElectiva110202-5/issues/23) | Confirmación de asistencia|
-| [HU027](https://github.com/migueltovarb/ISWElectiva110202-5/issues/27) | Notificación de cancelación de cita |
-| [HU028](https://github.com/migueltovarb/ISWElectiva110202-5/issues/33) | Prescripción de medicamentos|
-| [HU029](https://github.com/migueltovarb/ISWElectiva110202-5/issues/34) | Generación de receta médica digital|
-| [HU030](https://github.com/migueltovarb/ISWElectiva110202-5/issues/34) | Código de verificación|
+# Gestión Citas Medicas  
+
+## 📌 1. Historias de Usuario
+
+| ID    | Descripción                              | Enlace                                                                 |
+|-------|------------------------------------------|------------------------------------------------------------------------|
+| HU001 | Registro de pacientes                    | [Ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/1) |
+| HU002 | Registro de Médicos                      | [Ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/2) |
+| HU003 | Inicio de sesión                         | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/4) |                                                                 
+| HU004 | Recuperación de contraseña               | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/5) |                                                                          
+| HU005 | Gestión del perfil del paciente          | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/6) |                                                                          || HU006 | Gestión del perfil del médico           | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/7)                                                                        
+| HU007 | Cambio de contraseña                     | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/9)                                                                         
+| HU008 | Eliminación de cuenta                    | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/35)                                                                          
+| HU009 | Verificación de identidad                | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/12)                                                                         
+| HU010 | Solicitar cita médica                    | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/14)                                                                          
+| HU011 | Selección de especialidad                | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/14)                                                                         
+| HU012 | Selección de fecha y hora                | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/16)                                                                         
+| HU013 | Confirmación de cita                     | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/18)                                                                           
+| HU014 | Cancelación de cita                      | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/20)                                                                         
+| HU015 | Reagendar cita                           | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/22)                                                                         
+| HU016 | Ver mis citas agendadas                  | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/24)                                                                          
+| HU017 | Notificación de cita al médico           | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/25)                                                                          
+| HU018 | Recordatorio de cita                     | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/26)                                                                          
+| HU019 | Bloqueo de agenda del médico             | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/28)                                                                          
+| HU020 | Registro de consulta médica              | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/29)                                                                          
+| HU021 | Ingreso de síntomas del paciente         | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/30)                                                                          
+| HU022 | Diagnóstico del paciente                 | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/31)                                                                          
+| HU023 | Prescripción de medicamentos             | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/33)                                                                          
+| HU024 | Prescripción de medicamentos             | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/3)                                                                          
+| HU025 | Historial de citas y consultas del paciente | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/8)                                                                          
+| HU026 | Confirmación de asistencia               | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/23)                                                                          
+| HU027 | Notificación de cancelación de cita      | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/27)                                                                           
+| HU028 | Prescripción de medicamentos             | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/33)                                                                          
+| HU029 | Generación de receta médica digital      | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/34)                                                                           
+| HU030 | Código de verificación                   | [Ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/34) |
+
+## 📌 2. Requisitos No Funcionales
+
+### Seguridad
+| ID      | Descripción |
+|---------|-------------|
+| RNF-001 | Los datos sensibles de los usuarios deben estar cifrados tanto en tránsito como en reposo |
+| RNF-002 | Se deben registrar logs de acceso y modificaciones en los datos médicos |
+| RNF-003 | El sistema debe bloquear una cuenta después de 5 intentos fallidos de inicio de sesión |
+| RNF-004 | Debe implementarse autenticación multifactor (MFA) para médicos y administradores |
+| RNF-005 | La API debe contar con protección contra ataques como inyección SQL, XSS y CSRF |
+
+### Rendimiento
+| ID      | Descripción |
+|---------|-------------|
+| RNF-006 | Las consultas de citas médicas deben responder en menos de 2 segundos |
+| RNF-007 | El sistema debe soportar al menos 100 usuarios concurrentes sin degradación del rendimiento |
+| RNF-008 | La infraestructura debe ser capaz de escalar automáticamente según la demanda |
+| RNF-009 | El sistema debe manejar eficientemente grandes volúmenes de datos sin afectar el rendimiento |
+
+### Usabilidad y Compatibilidad
+| ID      | Descripción |
+|---------|-------------|
+| RNF-010 | La plataforma debe ser accesible desde dispositivos móviles y escritorio |
+| RNF-011 | La navegación debe ser intuitiva, siguiendo principios de usabilidad como la norma ISO 9241 |
+| RNF-012 | El sistema debe ser compatible con los navegadores Chrome, Firefox, Safari y Edge (últimas versiones) |
+
+### Disponibilidad y Recuperación
+| ID      | Descripción |
+|---------|-------------|
+| RNF-013 | El sistema debe estar disponible el 99.9% del tiempo (SLA) |
+| RNF-014 | En caso de fallo, el sistema debe recuperarse en menos de 5 minutos |
+| RNF-015 | Se deben realizar copias de seguridad automáticas cada 24 horas |
+| RNF-016 | En caso de pérdida de datos, el sistema debe poder restaurarse en menos de 30 minutos |
+
+### Mantenibilidad
+| ID      | Descripción |
+|---------|-------------|
+| RNF-017 | El sistema debe permitir actualizaciones sin afectar el servicio |
+| RNF-018 | Se debe garantizar compatibilidad con versiones anteriores hasta 2 años después de su lanzamiento |
+
+## 📌 3. Objetivos de Negocio
+
+- Optimizar la gestión de citas médicas para reducir tiempos de espera y mejorar la experiencia del paciente
+- Facilitar la comunicación entre médicos y pacientes mediante recordatorios y notificaciones en tiempo real
+- Asegurar el acceso seguro a la información médica, cumpliendo con normativas de privacidad y seguridad de datos
+- Digitalizar y centralizar el historial clínico de los pacientes para un mejor seguimiento y continuidad del tratamiento
+- Reducir ausencias en las citas médicas a través de recordatorios automatizados y confirmaciones previas
+- Aumentar la disponibilidad de atención médica mediante una plataforma escalable y eficiente
+- Mejorar la toma de decisiones mediante reportes y análisis de datos sobre el uso del sistema
+
+## 📌 4. Restricciones
+
+### Restricciones de Negocio
+- **Cumplimiento legal**: La plataforma debe cumplir con normativas de protección de datos médicos
+- **Política de cancelaciones**: No se pueden cancelar citas con menos de 24 horas de anticipación
+- **Manejo de disponibilidad**: Médicos deben bloquear agenda con 48 horas de anticipación mínima
+- **Acceso restringido**: Solo médicos y personal autorizado pueden acceder al historial clínico
+- **Auditoría obligatoria**: Registro de todas las modificaciones en citas y expedientes médicos
+- **Límites exportación**: Pacientes solo pueden exportar historial con autorización médica
+
+### Restricciones Tecnológicas
+- **Soporte multiplataforma**: Accesible desde navegadores web y dispositivos móviles
+- **Base de datos**: PostgreSQL para manejo de historiales médicos y citas
+- **Tecnologías**: 
+  - Backend: Python con Django
+  - Frontend: React
+- **Rendimiento**: 
+  - Soporte para 100+ usuarios concurrentes
+  - Operaciones críticas en <2 segundos
+- **Respaldo**: Copias de seguridad automáticas cada 24 horas
+- **Escalabilidad**: Arquitectura preparada para integración futura
+- **Almacenamiento**: Límite de 5MB por archivo adjunto en historial médico
 
+## 📌 5. Escenarios de Calidad
 
-# 📌 Requisitos No Funcionales  
 
-A continuación, se presentan los requisitos no funcionales organizados en una tabla para facilitar su lectura y gestión.  
 
-| **ID**      | **Descripción** |
-|-------------|----------------|
-|RNF-001: |Los datos sensibles de los usuarios deben estar cifrados tanto en tránsito como en reposo.|
-|RNF-002: |Se deben registrar logs de acceso y modificaciones en los datos médicos.|
-|RNF-003:| El sistema debe bloquear una cuenta después de 5 intentos fallidos de inicio de sesión.|
-|RNF-004:| Debe implementarse autenticación multifactor (MFA) para médicos y administradores.|
-|RNF-005:| La API debe contar con protección contra ataques como inyección SQL, XSS y CSRF.|
-|RNF-006:| Las consultas de citas médicas deben responder en menos de 2 segundos.|
-|RNF-007:| El sistema debe soportar al menos 100 usuarios concurrentes sin degradación del rendimiento.|
-|RNF-008:| La infraestructura debe ser capaz de escalar automáticamente según la demanda.|
-|RNF-009:| El sistema debe manejar eficientemente grandes volúmenes de datos sin afectar el rendimiento.|
-|RNF-010:|La plataforma debe ser accesible desde dispositivos móviles y escritorio.|
-|RNF-011:| La navegación debe ser intuitiva, siguiendo principios de usabilidad como la norma ISO 9241.|
-|RNF-012:| El sistema debe ser compatible con los navegadores Chrome, Firefox, Safari y Edge (últimas versiones).|
-|RNF-013:| El sistema debe estar disponible el 99.9% del tiempo (SLA).|
-|RNF-014: |En caso de fallo, el sistema debe recuperarse en menos de 5 minutos.|
-|RNF-015:| Se deben realizar copias de seguridad automáticas cada 24 horas.|
-|RNF-016:| En caso de pérdida de datos, el sistema debe poder restaurarse en menos de 30 minutos.|
-|RNF-017:| El sistema debe permitir actualizaciones sin afectar el servicio.|
-|RNF-018: |Se debe garantizar compatibilidad con versiones anteriores hasta 2 años después de su lanzamiento.|
+## 📌 7. User Story Mapping/Arbol de Utilidades 
 
-
-# 📌 Objetivos de Negocio 
-
-* Optimizar la gestión de citas médicas para reducir tiempos de espera y mejorar la experiencia del paciente. 
-
-* Facilitar la comunicación entre médicos y pacientes mediante recordatorios y notificaciones en tiempo real. 
-
-* Asegurar el acceso seguro a la información médica, cumpliendo con normativas de privacidad y seguridad de datos. 
-
-* Digitalizar y centralizar el historial clínico de los pacientes para un mejor seguimiento y continuidad del tratamiento. 
-
-* Reducir ausencias en las citas médicas a través de recordatorios automatizados y confirmaciones previas. 
-
-* Aumentar la disponibilidad de atención médica mediante una plataforma escalable y eficiente. 
-
-*  Mejorar la toma de decisiones mediante reportes y análisis de datos sobre el uso del sistema. 
-
-
-# 📌 Restricciones de Negocio 
-
-* Cumplimiento legal: La plataforma debe cumplir con normativas de protección de datos médicos, como la Ley de Protección de Datos Personales 
-
-* Política de cancelaciones: No se pueden cancelar citas con menos de 24 horas de anticipación para evitar inconvenientes con los médicos. 
-
-* Manejo de disponibilidad: Los médicos pueden bloquear su agenda, pero deben hacerlo con una anticipación mínima de 48 horas. 
-
-* Acceso restringido: Solo los médicos y el personal autorizado pueden acceder al historial clínico de los pacientes. 
-
-* Auditoría obligatoria: Se debe mantener un registro de todas las modificaciones realizadas en las citas y expedientes médicos. 
-
-* Límites en la exportación de datos: Los pacientes solo pueden exportar su historial médico con previa autorización del médico tratante. 
-
-
-
-# 📌 Restricciones Tecnológicas
-
-* Soporte multiplataforma: La aplicación debe ser accesible desde navegadores web modernos y dispositivos móviles. 
-
-* Base de datos: Se usará postgresql por su flexibilidad para manejar historiales médicos y citas. 
-
-* Lenguajes de programación: El backend será desarrollado en Python con Django, y el frontend en React  
-
-* El sistema debe soportar al menos 100 usuarios concurrentes sin degradación del rendimiento.
-
-* Tiempo de respuesta: Las operaciones críticas (agendar citas, consultar historial) deben ejecutarse en menos de 2 segundos. 
-
-* Respaldo de datos: Se deben realizar copias de seguridad automáticas cada 24 horas. 
-
-* Escalabilidad: La arquitectura debe permitir la integración con sistemas hospitalarios en el futuro. 
-
-* La plataforma debe ser accesible desde dispositivos móviles y escritorio, utilizando React como framework frontend.
-
-* Límites de almacenamiento: Se debe restringir el tamaño máximo de archivos adjuntos en el historial médico a 5MB por archivo.
-
-
-# 📌 User Story Mapping
-
-[User Story Mapping](https://miro.com/app/board/uXjVIYXWt0M=/?share_link_id=68635524069)
-
-
-# 📌 Escenarios de Calida
-
-# SEGURIDAD
-
-| ID  | LATENCIA | VERSION |
-|-----|----------|---------|
-| 1   |          | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Usuario no autenticado | Intento de acceso a la plataforma | Módulo de autenticación | Plataforma en operación normal |
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Se solicita ingreso de correo y contraseña | Acceso solo si las credenciales son correctas |
-
-
-| ID  | LATENCIA | VERSION |
-|-----|----------|---------|
-| 2  |          | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Usuario autenticado o atacante externo | Acceso o transmisión de datos sensibles | Base de datos y canal de comunicación | Plataforma en operación | 
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Los datos se almacenan y transmiten cifrados. | Implementación de AES-256 para datos en reposo y TLS 1.2+ en tránsito |
-
-| ID  | LATENCIA | VERSION |
-|-----|----------|---------|
-| 3 |          | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Usuario autenticado paciente o médico | Intento de acceso a historial clínico | Módulo de control de acceso |Plataforma en operación normal | 
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Solo los médicos pueden visualizar los historiales | Implementación de roles y permisos con RBAC. |
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 4|          | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Usuario autenticado | Acceso o modificación de datos médicos | Sistema de auditoría |Plataforma en producción | 
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Se almacena un log con fecha, usuario y acción realizada | Logs accesibles por administradores y retenidos por al menos 1 año |
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 5|          | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Usuario o atacante | 5 intentos fallidos de inicio de sesión | Sistema de autenticación |Plataforma en producción | 
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Cuenta bloqueada temporalmente | Bloqueo de 10 minutos o hasta restablecimiento manual|
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 6 |          | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Médico | Intento de inicio de sesión| Sistema de autenticación |Plataforma en producción | 
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Solicitud de código adicional (SMS, app de autenticación) | Acceso concedido solo tras validación de MFA|
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 7 |          | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Atacante externo| Intento de explotación de vulnerabilidades| API del sistema |Plataforma en producción | 
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Solicitud de código adicional (SMS, app de autenticación) | implementación de validación de entradas, ORM seguro y token CSRF|
-
- # ESCALABILIDAD.
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 8 |          | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Usuario autenticado| Consulta de citas médicas | Base de datos y backend |Plataforma en producción | 
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Respuesta rápida sin demoras perceptibles. | Tiempo de respuesta menor a 2 segundos en el 95% de los casos|
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 9 |          | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Aumento de carga| Incremento en la demanda de usuarios | Infraestructura en la nube |Plataforma en producción | 
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Escalado automático de recursos | Disponibilidad de instancias adicionales en menos de 30 segundos|
-
-# RENDIMIENTO
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 10 |          | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Múltiples usuarios simultáneos| Acceso concurrente al sistema | Servidor y base de datos |Plataforma bajo carga máxima esperada | 
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Funcionamiento estable sin degradación. | CPU menor al 70%, sin errores de tiempo de espera|
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 11 |          | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-|Sistema en producción   | Búsqueda y gestión de grandes volúmenes de datos |Plataforma con registros en crecimiento         | 
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Consultas eficientes sin degradación | Tiempo de consulta menor a 2 segundo|
-
-# Usabilidad 
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 12 |          | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Usuario | Intento de agendar o cancelar cita |Interfaz de usuario| Plataforma en producción |
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Flujo de usuario optimizado | Cita gestionada en máximo 3 interacciones |
-
-
-
-# 📌 Arbol de Utilidades
-
-[Arbol de utilidades](https://acortar.link/RcPBhc)
-
-# 📌 Vistas 4+1 
-
-# Vista de Contexto 
-![Captura de pantalla 2025-03-20 221112](https://github.com/user-attachments/assets/944113b0-9309-4faa-9096-30057ff3c939)
-
-
-# Vista de Despliegue 
-![Captura de pantalla 2025-03-20 221558](https://github.com/user-attachments/assets/710f089b-eb5f-47e7-b5e5-ecb0afaafa5c)
-
-
-# Vista de Información
-![Captura de pantalla 2025-03-20 221642](https://github.com/user-attachments/assets/09425b30-31d9-4b85-a9b6-504752964288)
-
-
-# Vista de Desarrollo
-
-![Captura de pantalla 2025-03-20 221736](https://github.com/user-attachments/assets/598d845f-2dfd-4b76-8e3c-276bf1f0d4eb)
-
-# Vista Funcional
-
-![Captura de pantalla 2025-03-20 221841](https://github.com/user-attachments/assets/87e825ba-08e9-4e46-8950-243d0208685a)
-
+- [User Story Mapping](https://miro.com/app/board/uXjVIYXWt0M=/?share_link_id=68635524069)
+- [Árbol de Utilidades](https://acortar.link/RcPBhc)
