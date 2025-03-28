@@ -108,8 +108,82 @@
 - **Almacenamiento**: Límite de 5MB por archivo adjunto en historial médico
 
 ## 📌 5. Escenarios de Calidad
+## 5. Escenarios de Calidad Mejorados
 
+### 5.1 Seguridad y Autenticación
 
+| ID  | Historia Relacionada | Escenario | Medida de Calidad | Criterio de Éxito |
+|-----|----------------------|-----------|-------------------|-------------------|
+| SC-01 | HU001, HU002, HU020, HU021 | Registro seguro de usuarios | Cifrado de datos sensibles | 100% de datos personales almacenados con AES-256 |
+| SC-02 | HU003 | Autenticación segura | Protección contra fuerza bruta | Bloqueo tras 5 intentos fallidos (100% efectivo) |
+| SC-03 | HU004, HU005 | Recuperación de cuenta | Seguridad del proceso | Token de un solo uso con caducidad ≤15 minutos |
+| SC-04 | HU007 | Cambio de contraseña | Validación de complejidad | 8+ caracteres, mayúsculas, números y símbolos |
+| SC-05 | HU020 | Verificación médica | Validación de credenciales | 100% de médicos verificados con código único |
+
+### 5.2 Rendimiento y Confiabilidad
+
+| ID  | Historia Relacionada | Escenario | Medida de Calidad | Criterio de Éxito |
+|-----|----------------------|-----------|-------------------|-------------------|
+| RN-01 | HU006, HU010 | Agendamiento de citas | Tiempo de respuesta | <1.5 segundos para 100 usuarios concurrentes |
+| RN-02 | HU016, HU028 | Consulta de historial | Rendimiento con grandes datasets | <2 segundos para historiales de 5+ años |
+| RN-03 | HU017, HU029 | Notificaciones en tiempo real | Latencia de entrega | ≤30 segundos desde evento hasta notificación |
+| RN-04 | HU012 | Disponibilidad de horarios | Actualización en tiempo real | 100% de slots mostrados actualizados |
+
+### 5.3 Usabilidad y Experiencia
+
+| ID  | Historia Relacionada | Escenario | Medida de Calidad | Criterio de Éxito |
+|-----|----------------------|-----------|-------------------|-------------------|
+| US-01 | HU010-HU015 | Flujo de agendamiento | Complejidad de pasos | ≤3 pasos para agendar cita (90% éxito primer intento) |
+| US-02 | HU022, HU025 | Registro de consulta | Eficiencia para médicos | ≤5 minutos por consulta registrada |
+| US-03 | HU018, HU019 | Recordatorios | Claridad de información | 100% de recordatorios con fecha, hora y especialista |
+| US-04 | HU026, HU027 | Notificaciones | Accionabilidad | 100% con botones de acción directa (confirmar/cancelar) |
+
+### 5.4 Integridad de Datos
+
+| ID  | Historia Relacionada | Escenario | Medida de Calidad | Criterio de Éxito |
+|-----|----------------------|-----------|-------------------|-------------------|
+| ID-01 | HU024, HU028 | Historial clínico | Consistencia de datos | 0% de registros perdidos en 5 años |
+| ID-02 | HU023, HU027 | Recetas médicas | Integridad documental | 100% de PDFs con firma digital válida |
+| ID-03 | HU014, HU015 | Cancelaciones | Actualización de estado | ≤1 minuto para reflejar cambios en el sistema |
+
+### 5.5 Disponibilidad
+
+| ID  | Historia Relacionada | Escenario | Medida de Calidad | Criterio de Éxito |
+|-----|----------------------|-----------|-------------------|-------------------|
+| DIS-01 | Todas | Acceso 24/7 | Uptime del sistema | 99.95% disponibilidad mensual |
+| DIS-02 | HU009, HU030 | Verificación en momentos pico | Resiliencia del sistema | ≤2 segundos delay durante peaks de 500+ usuarios |
+
+### 5.6 Escalabilidad
+
+| ID  | Historia Relacionada | Escenario | Medida de Calidad | Criterio de Éxito |
+|-----|----------------------|-----------|-------------------|-------------------|
+| ESC-01 | HU010, HU016 | Crecimiento de usuarios | Capacidad del sistema | Soporte para 10x aumento en usuarios sin degradación |
+| ESC-02 | HU024, HU028 | Crecimiento de datos | Almacenamiento | ≤3 segundos de query con 1M+ registros médicos |
+
+### 5.7 Casos Críticos Específicos
+
+| ID  | Historia Relacionada | Escenario | Medida de Calidad | Criterio de Éxito |
+|-----|----------------------|-----------|-------------------|-------------------|
+| CC-01 | HU014 | Cancelación con <24h | Manejo de excepciones | 100% de notificaciones al médico en ≤5 minutos |
+| CC-02 | HU018 | Recordatorios masivos | Distribución eficiente | 10,000+ notificaciones enviadas en ≤15 minutos |
+| CC-03 | HU027 | Generación de recetas | Carga de documentos | PDF generado en ≤8 segundos con 10+ medicamentos |
+
+## 📌 6. Arquitectura (Vistas 4+1)
+
+### Vista de Contexto
+![Diagrama](https://github.com/user-attachments/assets/944113b0-9309-4faa-9096-30057ff3c939)
+
+### Vista de Despliegue
+![Diagrama](https://github.com/user-attachments/assets/710f089b-eb5f-47e7-b5e5-ecb0afaafa5c)
+
+### Vista de Información
+![Diagrama](https://github.com/user-attachments/assets/09425b30-31d9-4b85-a9b6-504752964288)
+
+### Vista de Desarrollo
+![Diagrama](https://github.com/user-attachments/assets/598d845f-2dfd-4b76-8e3c-276bf1f0d4eb)
+
+### Vista Funcional
+![Diagrama](https://github.com/user-attachments/assets/87e825ba-08e9-4e46-8950-243d020
 
 ## 📌 7. User Story Mapping/Arbol de Utilidades 
 
