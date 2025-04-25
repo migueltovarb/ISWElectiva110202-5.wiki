@@ -13,7 +13,7 @@
 | HU008 | Eliminación de cuenta                    | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/35)                                                                          
 | HU009 | Verificación de identidad                | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/12)                                                                         
 | HU010 | Solicitar cita médica                    | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/14)                                                                          
-| HU011 | Selección de especialidad                | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/14)                                                                         
+| HU011 | Selección de especialidad                | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/15)                                                                         
 | HU012 | Selección de fecha y hora                | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/16)                                                                         
 | HU013 | Confirmación de cita                     | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/18)                                                                           
 | HU014 | Cancelación de cita                      | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/20)                                                                         
