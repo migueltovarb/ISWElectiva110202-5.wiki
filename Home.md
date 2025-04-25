@@ -26,7 +26,7 @@
 | HU021 | Ingreso de síntomas del paciente         | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/30)                                                                          
 | HU022 | Diagnóstico del paciente                 | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/31)                                                                          
 | HU023 | Prescripción de medicamentos             | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/33)                                                                          
-| HU024 | Prescripción de medicamentos             | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/3)                                                                          
+| HU024 | Historial clínico del paciente             | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/3)                                                                          
 | HU025 | Historial de citas y consultas del paciente | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/8)                                                                          
 | HU026 | Confirmación de asistencia               | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/23)                                                                          
 | HU027 | Notificación de cancelación de cita      | [ver issue](https://github.com/migueltovarb/ISWElectiva110202-5/issues/27)                                                                           
