@@ -189,3 +189,13 @@
 
 - [User Story Mapping](https://miro.com/app/board/uXjVIYXWt0M=/?share_link_id=68635524069)
 - [Árbol de Utilidades](https://acortar.link/RcPBhc)
+
+## 📌 8. Medicion velocidad
+
+[EXCEL VELOCIDAD](https://docs.google.com/spreadsheets/d/1sb5vMV5aZTw7aLDOf6mCVcdlbbDbuc5o/edit?usp=sharing&ouid=108559273346090897940&rtpof=true&sd=true)
+
+## 📌 9. Videos weaklys, sprints y video FINAL 
+
+[VIDEOS](https://drive.google.com/drive/folders/1pc-wi82P8J5yxUijhK_mM8XJmytt6vU_?usp=sharing)
+
+
