@@ -171,19 +171,19 @@
 ## 📌 6. Arquitectura (Vistas 4+1)
 
 ### Vista de Contexto
-![Diagrama](https://github.com/user-attachments/assets/944113b0-9309-4faa-9096-30057ff3c939)
+![Diagrama](![image](https://github.com/user-attachments/assets/85c7c0dd-c123-4b8f-8c0a-7ebeba02e1fa))
 
 ### Vista de Despliegue
-![Diagrama](https://github.com/user-attachments/assets/710f089b-eb5f-47e7-b5e5-ecb0afaafa5c)
+![Diagrama](![nLPDJzj04BrRydyOScbxG1ouHMfLnpOqKWffDW6fwcLh3s6BiLtl6a4h_djdr-ju4pjGaAfQ22tZDxDllfxvA1MlL7sR-Tw1kiPRX3BZ8lSztti3x_K35rEs322AwOVDPzFuT1L3y7MrY9ltlgU4oX0k18M25252MMO2rpN28GI_wWeXp8ewrJ4FKhmIESBPESNBYnG](https://github.com/user-attachments/assets/bb42a719-95be-4b40-b72a-671c21b215e6))
 
 ### Vista de Información
-![Diagrama](https://github.com/user-attachments/assets/09425b30-31d9-4b85-a9b6-504752964288)
+![Diagrama](![image](https://github.com/user-attachments/assets/aadafd3f-e76e-4b7e-9823-6fe11fdc70af))
 
 ### Vista de Desarrollo
-![Diagrama](https://github.com/user-attachments/assets/598d845f-2dfd-4b76-8e3c-276bf1f0d4eb)
+![Diagrama](![image](https://github.com/user-attachments/assets/3a670d40-6671-4d21-82c5-cb6d74b65d0c))
 
 ### Vista Funcional
-![Diagrama](https://github.com/user-attachments/assets/87e825ba-08e9-4e46-8950-243d020
+![Diagrama](![image](https://github.com/user-attachments/assets/133263c4-028b-4b49-ad81-693c951ec86d))
 
 ## 📌 7. User Story Mapping/Arbol de Utilidades 
 
