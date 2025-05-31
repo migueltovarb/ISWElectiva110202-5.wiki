@@ -171,19 +171,19 @@
 ## 📌 6. Arquitectura (Vistas 4+1)
 
 ### Vista de Contexto
-![Diagrama](![image](https://github.com/user-attachments/assets/85c7c0dd-c123-4b8f-8c0a-7ebeba02e1fa))
+[Vista de contexto](https://drive.google.com/file/d/16dSNiWdjB5zszQS4H8llWBJWnA8hR7jP/view?usp=sharing)
 
 ### Vista de Despliegue
-![Diagrama](![nLPDJzj04BrRydyOScbxG1ouHMfLnpOqKWffDW6fwcLh3s6BiLtl6a4h_djdr-ju4pjGaAfQ22tZDxDllfxvA1MlL7sR-Tw1kiPRX3BZ8lSztti3x_K35rEs322AwOVDPzFuT1L3y7MrY9ltlgU4oX0k18M25252MMO2rpN28GI_wWeXp8ewrJ4FKhmIESBPESNBYnG](https://github.com/user-attachments/assets/bb42a719-95be-4b40-b72a-671c21b215e6))
+[vista de despliegue](https://drive.google.com/file/d/1ZAATJp8oipsmJAQ2luGoXKeAxRLKgjZl/view?usp=sharing)
 
 ### Vista de Información
-![Diagrama](![image](https://github.com/user-attachments/assets/aadafd3f-e76e-4b7e-9823-6fe11fdc70af))
+[vista de informacion](https://drive.google.com/file/d/1w25QOd9qiAzx4Wh7EMQUn1yTc9nEPbHk/view?usp=sharing)
 
 ### Vista de Desarrollo
-![Diagrama](![image](https://github.com/user-attachments/assets/3a670d40-6671-4d21-82c5-cb6d74b65d0c))
+[vista de desarrollo](https://drive.google.com/file/d/1Jy8cXh9rMNGZdKITuf7ddxsa4FX1Rfah/view?usp=sharing)
 
 ### Vista Funcional
-![Diagrama](![image](https://github.com/user-attachments/assets/133263c4-028b-4b49-ad81-693c951ec86d))
+[vista funcional](https://drive.google.com/file/d/1QGpYOjl4XPQTasXzLNWFnSj8wfL8T_rH/view?usp=sharing)
 
 ## 📌 7. User Story Mapping/Arbol de Utilidades 
 
